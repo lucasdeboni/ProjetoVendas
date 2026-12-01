@@ -118,6 +118,27 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="btnRelatorio.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8
+        YQUAAAAJcEhZcwAACxIAAAsSAdLdfvwAAANqSURBVHhe7ZjbSxRRHMf9Iwq6SC9mFyiEsjK8QD2YSfe0
+        h6AeLHooKIJcixKLMjXzhpJFUEaR1lJtVhreKrXV3UQkdcV0MUsDIy9o6m6KvzhLk9v5zczOuDXnEOcH
+        n5eZOed3vp+ZhzMnIECUKFGiNFSuzR2fa3cDA9LptTAphgII7CUYLaDYMQX32n94X2MrwWgB5s4pcI7N
+        8COBhYDe8Rl+JLASwI0ElgK4kMBaAHMJPAhgKoEXAcwk8CSAiQTeBBgugUcBhkrgVYAk4U7brIQc2+QW
+        ev1+l9ECSCDrl2nN1PZNQ0HTr/E2dzy9fr/LaAF+IQQIAUIAvX6/SwgQAoSAvyYgo34CzlaOwvHSIXj8
+        uhru1rdBYeM39Nyc4VFAZsMkHLg/ABsyu2FxUissNL334C4J9uAqWQE9T/dDVWURFNhG0Hhd8Cbg0MOv
+        EJzi+B3aG0mAN0PmcCivMaN5NMOLgOxGF0QX9qLQvgRItLw4Dfm272hen/AgINvmgvBsJwpMQ4em6SpN
+        gDz7BJpfFR4EbL/5GYWVgw4sh738IppfFdYCTpUNo6BK0GGVeFDbgPoowlpAaEYXCqoEHVSJT5a9kGt3
+        oV6ysBRgKh9BIdWgg6pxv64Z9ZOFpYDdt/pQSDXokGpYX15F/WRhKWCtjs9fr4CPln2onywsBSw7L7/h
+        UYIOqcbgoyjUTxaWAgLPzG5ztdCRtQM6L8dowpG2DfWThaWAoGR9X8Ae0xNwhM0D56oAnzg2zkf9ZGEp
+        ICS1E4X0RUxiGbRGBqLANM2xIaifLCwFRF9T3/srEZVYDS2bg1Bob2qOJqB+srAUcMwyiMJpZZ2pFuzR
+        q1FwiZIbGv8QWQog//1Lk9tROK2EmKxgjQ1F4dsjFkD+W43nBCwFEA4WD6Bgelie9A5e7dr0hwBLeh7q
+        owhrAVmNLliT9gEF00NQYhNUxG/1hG/aGQZ5DTrOBVgLIFx6M654CqSVJaYWMB8+AtcretD8qvAggHCu
+        ahRWXuhAwbRCxqbUjKF5fcKLAEJa3ThEaDgZoonMcUJqnc6TIAmeBEicfD4M6690w6IkHFaC3CPPnHg2
+        jMbrgkcBEuStklPiuNv9nk0TIa6o33Ntzm+chmcBhiAECAFCAL1+v0sIEAKEACEANeKVfyFAlChR/2X9
+        BKQJHbZFmP/jAAAAAElFTkSuQmCC
+</value>
+  </data>
   <data name="$this.Icon" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
         AAABAAEAAAAAAAEAIAAoIAQAFgAAACgAAAAAAQAAAAIAAAEAIAAAAAAAAAAEAHYAAAB2AAAAAAAAAAAA

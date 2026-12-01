@@ -65,5 +65,13 @@ namespace ProjetoVenda.formularios
         {
 
         }
+
+        private void txtSenha_KeyPress(object sender, KeyPressEventArgs e)
+        {
+            if (e.KeyChar == 13)
+            {
+                this.btnEntrar_Click(this, EventArgs.Empty);
+            }
+        }
     }
 }

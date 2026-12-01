@@ -23,7 +23,8 @@ namespace ProjetoVenda.formularios
             Funcionario? funcionario = controller.usuarioAutenticado();
             string nome = (funcionario != null) ? funcionario.nome : "";
             this.Text += $" - {nome}";
-            listaBotoesMenu = new List<Button> { btnCadProduto, btnCadVenda, btnCadFuncionario, btnPerfil };
+
+            listaBotoesMenu = new List<Button> { btnCadProduto, btnCadVenda, btnCadFuncionario, btnPerfil, btnRelatorio };
         }
 
         private void frmPrincipal_Load(object sender, EventArgs e)
@@ -35,6 +36,7 @@ namespace ProjetoVenda.formularios
             if (!adm)
             {
                 this.btnCadFuncionario.Visible = false;
+                this.btnRelatorio.Visible = false;
             }
         }
 
@@ -88,7 +90,6 @@ namespace ProjetoVenda.formularios
         }
 
 
-
         private void btnCadVenda_Click(object sender, EventArgs e)
         {
             frmCadastroVenda frm = new frmCadastroVenda();
@@ -98,6 +99,16 @@ namespace ProjetoVenda.formularios
             //formularioAtivo = true;
             ativarBotao(btnCadVenda);
         }
+        private void btnRelatorio_Click(object sender, EventArgs e)
+        {
+            frmGeraRelatorio frm = new frmGeraRelatorio();
+            exibirFormulario(frm);
+
+            desativarBotao(listaBotoesMenu);
+            ativarBotao(btnCadProduto);
+        }
+
+
         private void btnSair_Click(object sender, EventArgs e)
         {
             // evento para sair
@@ -109,7 +120,7 @@ namespace ProjetoVenda.formularios
         private void desativarBotao(List<Button> botoes)
         {
             //formularioAtivo = false;
-            foreach(Button botao in botoes)
+            foreach (Button botao in botoes)
             {
                 botao.BackColor = SystemColors.Menu;
                 botao.ForeColor = SystemColors.ControlText;
@@ -121,5 +132,6 @@ namespace ProjetoVenda.formularios
             button.BackColor = Color.RoyalBlue;
             button.ForeColor = Color.White;
         }
+
     }
 }

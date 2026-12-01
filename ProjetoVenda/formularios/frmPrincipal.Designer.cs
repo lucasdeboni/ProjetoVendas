@@ -39,6 +39,7 @@
             panel1 = new Panel();
             lblTitulo = new Label();
             painelPrincipal = new Panel();
+            btnRelatorio = new Button();
             panel2.SuspendLayout();
             panel1.SuspendLayout();
             SuspendLayout();
@@ -88,6 +89,7 @@
             // 
             panel2.BackColor = SystemColors.MenuHighlight;
             panel2.BorderStyle = BorderStyle.FixedSingle;
+            panel2.Controls.Add(btnRelatorio);
             panel2.Controls.Add(btnCadVenda);
             panel2.Controls.Add(btnPerfil);
             panel2.Controls.Add(btnSair);
@@ -175,6 +177,21 @@
             painelPrincipal.Size = new Size(843, 769);
             painelPrincipal.TabIndex = 6;
             // 
+            // btnRelatorio
+            // 
+            btnRelatorio.BackColor = SystemColors.Menu;
+            btnRelatorio.FlatAppearance.MouseOverBackColor = Color.CornflowerBlue;
+            btnRelatorio.FlatStyle = FlatStyle.Flat;
+            btnRelatorio.Image = (Image)resources.GetObject("btnRelatorio.Image");
+            btnRelatorio.Location = new Point(16, 445);
+            btnRelatorio.Name = "btnRelatorio";
+            btnRelatorio.Size = new Size(136, 87);
+            btnRelatorio.TabIndex = 6;
+            btnRelatorio.Text = "Relatório";
+            btnRelatorio.TextImageRelation = TextImageRelation.TextAboveImage;
+            btnRelatorio.UseVisualStyleBackColor = false;
+            btnRelatorio.Click += btnRelatorio_Click;
+            // 
             // frmPrincipal
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
@@ -207,5 +224,6 @@
         private Button btnPerfil;
         private Button btnCadVenda;
         private Label lblTitulo;
+        private Button btnRelatorio;
     }
 }

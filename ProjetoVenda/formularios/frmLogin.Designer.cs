@@ -46,6 +46,7 @@
             txtSenha.PasswordChar = '*';
             txtSenha.Size = new Size(190, 23);
             txtSenha.TabIndex = 1;
+            txtSenha.KeyPress += txtSenha_KeyPress;
             // 
             // txtUsuario
             // 
